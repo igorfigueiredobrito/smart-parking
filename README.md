@@ -1,4 +1,4 @@
-# Smart Parking v2 🚗💨
+# Smart Parking 🚗💨
 
 Um sistema completo de estacionamento inteligente contendo um Aplicativo Mobile (React Native / Expo), uma API Backend (Python / Flask / SQLite) e integração em tempo real com hardware (via MQTT / HiveMQ).
 
